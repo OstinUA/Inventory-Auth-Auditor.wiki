@@ -9,6 +9,7 @@
 | [Architecture](Architecture) | Project structure, key files and how they interact |
 | [Changelog](Changelog) | Key features and changes |
 | [Contributing](Contributing) | How to run locally, code style and PR process |
+| [Environment Variables](Environment-Variables) | Full reference of every env var |
 | [How It Works](How-It-Works) | Step-by-step runtime flow and logic |
 | [Security](Security) | Secrets, auth, risks and recommendations |
 | [Setup and Configuration](Setup-and-Configuration) | Prerequisites, installation and all env variables |
@@ -16,7 +17,7 @@
 
 ---
 
-![pages](https://img.shields.io/badge/pages-7-blue?style=flat-square)
+![pages](https://img.shields.io/badge/pages-8-blue?style=flat-square)
 [![auto](https://img.shields.io/badge/generated-OstinUA-purple?style=flat-square)](https://github.com/OstinUA)
 ![wiki](https://img.shields.io/badge/wiki-up--to--date-green?style=flat-square)
 ![last commit](https://img.shields.io/github/last-commit/OstinUA/Ads.txt-App-ads.txt-line-Valid-checker?style=flat-square)
