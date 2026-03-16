@@ -1,38 +1,34 @@
-## Setup Prerequisites
+## Prerequisites
 
-### Required Tools
-*   **Google Chrome** (or any Chromium-based browser compatible with Manifest V3 extensions).
-*   **Git** for cloning the repository.
+To use the Ads.txt/App-ads.txt Line Valid-checker, you will need:
 
-## Local Installation
+*   **Google Chrome Browser**: The extension is built for Chrome (or Chromium-based browsers).
+*   **Local Copy of the Repository**: Download or clone the repository to your local machine.
 
-### Step-by-step Setup
-To set up and run the Ads.txt/App-ads.txt line Valid-checker extension locally:
+## Installation
 
-1.  **Clone the repository**: Open your terminal or command prompt and execute:
-    ```bash
-    git clone https://github.com/your-username/Ads.txt-App-ads.txt-line-Valid-checker.git
-    ```
-    (Replace `your-username` if you have forked the repository).
-2.  **Navigate to the project directory**:
-    ```bash
-    cd Ads.txt-App-ads.txt-line-Valid-checker
-    ```
-3.  **Open Chrome Extensions management page**: In your Chrome browser, go to `chrome://extensions/`.
-4.  **Enable Developer mode**: Locate the "Developer mode" toggle (usually in the top-right corner of the page) and switch it on.
-5.  **Load unpacked extension**: Click the "Load unpacked" button that appears.
-6.  **Select the repository folder**: Browse to and select the root directory of the `Ads.txt-App-ads.txt-line-Valid-checker` repository you cloned in step 1.
+The extension is installed by loading it as an unpacked extension in your Chrome browser.
 
-The extension icon will now appear in your browser's toolbar. Click it to open the validation popup.
+1.  **Download/Clone**: Obtain the repository files by cloning `git clone https://github.com/OstinUA/Ads.txt-App-ads.txt-line-Valid-checker.git` or downloading the ZIP file and extracting it.
+2.  **Open Chrome Extensions Page**: Navigate to `chrome://extensions` in your Chrome browser.
+3.  **Enable Developer Mode**: Toggle on the "Developer mode" switch, usually located in the top-right corner of the extensions page.
+4.  **Load Unpacked**: Click the "Load unpacked" button.
+5.  **Select Repository Folder**: Browse to the directory where you downloaded/cloned the `Ads.txt-App-ads.txt-line-Valid-checker` repository and select that folder.
+6.  **Verify Installation**: The "Ads.txt/App-ads.txt line Valid-checker" extension should now appear in your list of installed extensions. An icon will appear in your browser's toolbar.
 
-## Configuration
+## Environment Variables and Secrets
 
-### Extension Settings
-This project is a client-side Chrome Extension and does not utilize traditional environment variables (like `.env` files) or external secrets for its operation. All user-configurable settings are managed directly through the extension's popup user interface and are persisted locally within your browser using `chrome.storage.local`.
+This Chrome extension operates entirely client-side within the browser environment. It does **not** utilize traditional server-side environment variables or external API secrets.
 
-Key settings configurable via the extension's UI include:
-*   **Target List**: The list of domains for which `ads.txt` or `app-ads.txt` files will be fetched and validated.
-*   **Reference List**: The canonical set of `(domain, publisher-id, account-type)` tuples used for validation against target files.
-*   **File Type**: Selects between `ads.txt` and `app-ads.txt` validation modes.
-*   **View Mode**: Filters the displayed results (e.g., to show only warnings or errors).
-*   **Batch Size**: Controls the number of concurrent network requests for domains (`2`, `5`, `10`, `20`) to balance speed and stability.
+All configuration is managed directly within the extension's popup interface and saved using Chrome's local storage (`chrome.storage.local`) for persistence between sessions. These are user-specific settings, not system-wide environment variables.
+
+### User-Configurable Settings (Stored Locally)
+
+*   **`targets`**: A list of domains (one per line) to be checked for `ads.txt` or `app-ads.txt` files.
+*   **`refs`**: Reference `ads.txt` or `app-ads.txt` lines (one per line) against which target domains are validated.
+*   **`fileType`**: Selects whether to validate `ads.txt` or `app-ads.txt` files.
+*   **`viewMode`**: Determines how results are displayed (e.g., all results, only mismatches).
+*   **`batchSize`**: Configures the number of domains to process concurrently, affecting performance and resource usage.
+
+---
+*Generated from [3091c93](https://github.com/OstinUA/Ads.txt-App-ads.txt-line-Valid-checker/commit/3091c93a7b5f81ee41b3a5358c0cb64e27320f51) · 2026-03-16 09:41 UTC*
